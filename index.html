@@ -3,137 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My API Store</title>
-    <!-- Custom External CSS -->
-    <link rel="stylesheet" href="style.css">
-    <!-- FontAwesome Icons -->
+    <title>Phone Finder Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header / Navbar -->
     <header class="header">
-        <h1 class="brand-title">My API Store</h1>
+        <a href="#" class="brand-title">Phone<span>Hub</span></a>
         <button class="btn-primary">Sign Up</button>
     </header>
 
-    <!-- Main Content -->
     <main>
-        
-        <!-- Hero Section -->
         <section class="hero-section">
-            <h2 class="hero-title">Apple Iphone 13 Pro Max</h2>
+            <h1 class="hero-title">Apple iPhone 15 Pro Max</h1>
             <p class="hero-desc">
-                There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.
+                Explore the latest gadgets, compare specifications, and find your ideal flagship smartphone with zero hassle.
             </p>
-            <button class="btn-primary">Buy Now</button>
+            <button class="btn-primary">Explore Now</button>
         </section>
 
-        <!-- Mockup Display Section -->
-        <section class="mockup-section">
-            <div class="mockup-side">
-                <img src="https://pngimg.com/uploads/iphone_12/iphone_12_PNG19.png" alt="iPhone Left" class="mockup-img">
-            </div>
-            <div class="mockup-center">
-                <img src="https://pngimg.com/uploads/iphone_12/iphone_12_PNG19.png" alt="iPhone Center" class="mockup-img">
-            </div>
-            <div class="mockup-side">
-                <img src="https://pngimg.com/uploads/iphone_12/iphone_12_PNG19.png" alt="iPhone Right" class="mockup-img">
-            </div>
-        </section>
-
-        <!-- Search Section -->
         <section class="search-section">
-            <h3 class="section-title">Search Your Phone</h3>
+            <h2 class="section-title">Search Your Desired Phone</h2>
             <div class="search-box">
-                <div class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-                <input type="text" id="search-input" placeholder="Search Your Phone (e.g. iphone, samsung)..." class="search-input">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="e.g. iphone, samsung, oppo..." class="search-input">
                 <button id="search-btn" class="btn-primary">Search</button>
             </div>
         </section>
 
-        <!-- Product Cards Grid Section (API data will load here) -->
+        <div id="loading-spinner" class="spinner-container display-none">
+            <div class="spinner"></div>
+        </div>
+
         <section class="products-section">
             <div id="products-container" class="products-grid">
-                <!-- API থেকে ফোনগুলো জাভাস্ক্রিপ্ট দিয়ে এখানে লোড হবে -->
             </div>
         </section>
-
     </main>
 
-    <!-- Footer Section -->
     <footer class="footer">
         <div class="footer-container">
-            
-            <!-- Top Footer Bar -->
             <div class="footer-top">
                 <div>
-                    <h3 class="footer-brand">My API Store</h3>
-                    <p class="footer-subtitle">Learn How to use API Store</p>
+                    <h3 class="footer-brand">Phone<span>Hub</span></h3>
+                    <p class="footer-subtitle">Your ultimate destination for smartphone discovery.</p>
                 </div>
                 <div class="footer-actions">
-                    <a href="#" class="social-icon facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="#" class="social-icon twitter">
-                        <i class="fa-brands fa-x-twitter"></i>
-                    </a>
-                    <a href="#" class="social-icon instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
+                    <a href="#" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon instagram"><i class="fa-brands fa-instagram"></i></a>
                     <button class="btn-primary">Join Premium</button>
                 </div>
             </div>
 
-            <!-- Footer Navigation Columns -->
             <div class="footer-grid">
                 <div>
-                    <h4 class="footer-col-title">Products</h4>
+                    <h4 class="footer-col-title">Categories</h4>
                     <ul class="footer-links">
-                        <li><a href="#">Browse Jobs</a></li>
-                        <li><a href="#">Remote Jobs</a></li>
-                        <li><a href="#">Company Jobs</a></li>
-                        <li><a href="#">Startup Jobs</a></li>
+                        <li><a href="#">Apple iPhones</a></li>
+                        <li><a href="#">Samsung Galaxy</a></li>
+                        <li><a href="#">Google Pixel</a></li>
+                        <li><a href="#">Budget Phones</a></li>
                     </ul>
                 </div>
-
                 <div>
-                    <h4 class="footer-col-title">Products</h4>
+                    <h4 class="footer-col-title">Company</h4>
                     <ul class="footer-links">
-                        <li><a href="#">Browse Jobs</a></li>
-                        <li><a href="#">Remote Jobs</a></li>
-                        <li><a href="#">Company Jobs</a></li>
-                        <li><a href="#">Startup Jobs</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Contact</a></li>
                     </ul>
                 </div>
-
                 <div>
-                    <h4 class="footer-col-title">Products</h4>
+                    <h4 class="footer-col-title">Support</h4>
                     <ul class="footer-links">
-                        <li><a href="#">Browse Jobs</a></li>
-                        <li><a href="#">Remote Jobs</a></li>
-                        <li><a href="#">Company Jobs</a></li>
-                        <li><a href="#">Startup Jobs</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">API Status</a></li>
                     </ul>
                 </div>
-
                 <div>
-                    <h4 class="footer-col-title">Products</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">Browse Jobs</a></li>
-                        <li><a href="#">Remote Jobs</a></li>
-                        <li><a href="#">Company Jobs</a></li>
-                        <li><a href="#">Startup Jobs</a></li>
-                    </ul>
+                    <h4 class="footer-col-title">Stay Connected</h4>
+                    <p class="footer-text">Subscribe to get notified about the latest releases and news.</p>
                 </div>
             </div>
-
         </div>
     </footer>
 
-    <!-- External JavaScript File for API -->
     <script src="script.js"></script>
 </body>
 </html>
